@@ -1,10 +1,10 @@
 package garages;
 
-import lombok.Getter;
-import lombok.RequiredArgsConstructor;
-
 import java.text.SimpleDateFormat;
 import java.util.Date;
+
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
 
 /**
  * Représente un stationnement d'une voiture dans un garage.
